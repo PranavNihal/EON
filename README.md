@@ -4,7 +4,7 @@
 
 Eon is written entirely in raw x86_64 Assembly. It has no runtime, no virtual machine, and no external dependencies — just your logic and the hardware.
 
-> **Status:** Parser complete. Compiler in progress.
+> **Status:** lexer complete. parser in progress.
 
 ---
 
@@ -73,8 +73,8 @@ Uses `mfence` and bus-locking instructions under the hood.
 | Component  | Status         |
 |------------|----------------|
 | Lexer      | ✅ Complete     |
-| Parser     | ✅ Complete     |
-| Compiler   | 🔧 In progress |
+| Parser     |  In Progress     |
+| Compiler   | Planned |
 | Stdlib     | 📋 Planned     |
 
 ---
